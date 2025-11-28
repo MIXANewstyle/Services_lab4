@@ -14,6 +14,8 @@ public class Car {
     private String model;
     private int year;
     private double price;
+    private String ownerId; // ID пользователя, который владеет машиной
+    private String confirmationStatus; // "Waiting" или "Confirmed at 2025-..."
 
     public Car() {
     }
@@ -37,4 +39,8 @@ public class Car {
     public void setYear(int year) { this.year = year; }
     public double getPrice() { return price; }
     public void setPrice(double price) { this.price = price; }
+    public String getOwnerId() { return ownerId; }
+    public void setOwnerId(String ownerId) { this.ownerId = ownerId; }
+    public String getConfirmationStatus() { return confirmationStatus; }
+    public void setConfirmationStatus(String confirmationStatus) { this.confirmationStatus = confirmationStatus; }
 }
